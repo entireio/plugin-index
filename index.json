@@ -34,7 +34,7 @@
     {
       "name": "stream",
       "repo_url": "https://github.com/entireio/entire-stream",
-      "description": "Stream Claude Code, Pi, Droid and Cursor sessions to Entire, live and read-only",
+      "description": "Stream Claude Code, Codex, OpenCode, Pi, Cursor and Droid sessions to Entire, live and read-only",
       "official": true
     },
     {
